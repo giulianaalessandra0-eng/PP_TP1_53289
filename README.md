@@ -27,4 +27,8 @@ Se aplicaron los conceptos principales de Programación Orientada a Objetos vist
 1. Clonar este repositorio o descargar el código.
 2. Abrir el proyecto en IntelliJ IDEA o cualquier IDE de Java (JDK 11 o superior).
 3. Ejecutar el archivo App.java desde la carpeta src.
-   
+
+## Capturas y Diagramas 
+![Cuadro Ejercicio 4](Imagenes/ejercicio4.png)
+![Ejecución del programa](Imagenes/ejecucion.png)
+
